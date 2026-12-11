@@ -1,0 +1,11 @@
+Metric,Value
+Original records,3367.0
+Missing SMILES,0.0
+Invalid SMILES,0.0
+Duplicate structures,0.0
+Valid unique structures,3367.0
+Fingerprint radius,2.0
+Fingerprint size,1024.0
+PC1 explained variance (%),3.5166410390627094
+PC2 explained variance (%),3.0767279593074752
+Total explained variance (%),6.593368998370185
